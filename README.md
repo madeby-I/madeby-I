@@ -17,9 +17,5 @@ Founder. I build tools that make data useful.
 ## Tech stack
 Python · JavaScript · FastAPI · DuckDB · MCP · HTML/CSS
 
-## Activity
-<img src="https://streak-stats.demolab.com?user=madeby-I" alt="Contribution streak">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=madeby-I&theme=github-compact" width="100%" alt="Contribution graph">
-
 ## Links
 [GitHub](https://github.com/madeby-I) · [OpenUA website](https://openua.pages.dev)
