@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Ivan 👋
 
-<!--
-**madeby-I/madeby-I** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build tools that make data useful.
 
-Here are some ideas to get you started:
+## 🇺🇦 OpenUA
+**Ukraine's public data, in one place and in plain words.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 1,161 public sources: exchange rates, prices, tenders, budgets, jobs, energy and more
+- Ukrainian and English
+- Website, REST API and MCP server for AI assistants
+- Open source, MIT license
+
+**[Live site](https://openua.pages.dev/?lang=en)** · **[Code](https://github.com/madeby-I/OpenUA)**
